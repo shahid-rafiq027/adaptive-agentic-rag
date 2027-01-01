@@ -23,7 +23,7 @@ This manuscript is currently under development and has not yet been published.
 
 The experiments use Python, PyTorch, Hugging Face Transformers, Sentence Transformers, and scikit-learn. A CUDA-compatible GPU is required for the current notebook configuration.
 
-## Authors
+## Author
 
 - Shahid Rafique — Superior University, Lahore, Pakistan
-......
+
