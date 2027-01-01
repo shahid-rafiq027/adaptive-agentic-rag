@@ -2,7 +2,7 @@
 
 **An Information-, Decision- and Optimization-Theoretic Survey**
 
-**Authors:** Shahid Rafique and Hammas Ali
+**Author:** Shahid Rafique
 
 ## About
 
