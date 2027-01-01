@@ -2,7 +2,7 @@
 
 **An Information-, Decision- and Optimization-Theoretic Survey**
 
-**Author:** Shahid Rafique
+**Author:** Shahid Rafique, Hamas Ali
 
 ## About
 
@@ -17,7 +17,6 @@ The manuscript is currently under development and has not yet been published.
 ## Repository Contents
 
 - `RAG_Survey.ipynb` — Main experimental notebook containing the implementation and evaluation procedures.
-- `results/` — Experimental outputs, individual model results, and replication summaries.
 
 ## Experimental Setup
 
@@ -120,6 +119,6 @@ These results represent preliminary findings based on three experimental runs. F
 
 ## Author
 
-**Shahid Rafique**
+**Shahid Rafique**, Hamas Ali
 
 Superior University, Lahore, Pakistan.
